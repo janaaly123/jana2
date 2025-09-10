@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1757479321 source:c:\users\dr.manar\desktop\c++\project1 in c++\jana\data structure\main.cpp
+	<iostream>
+	<Manager.h>
+
+1757479362 c:\users\dr.manar\desktop\c++\project1 in c++\jana\data structure\include\manager.h
+	<iostream>
+
